@@ -20,7 +20,7 @@
 )
 
 (deffacts hechos_iniciales
-  (indice_cromatico (PI 0.01 6))
+  (indice_cromatico (PI 0 6))
 )
 
 (defrule regla_a_crudas_media
