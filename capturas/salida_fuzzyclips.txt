@@ -1,0 +1,18 @@
+﻿        FuzzyCLIPS V6.10d (10/22/2004)
+FuzzyCLIPS> FuzzyCLIPS> Defining deftemplate: indice_cromatico
+Defining deftemplate: temperatura
+Defining deffacts: hechos_iniciales
+Defining defrule: regla_a_crudas_media +j
+Defining defrule: regla_b_medio_alta +j
+Defining defrule: regla_c_doraditas_baja +j
+Defining defrule: desdifusificar_y_mostrar +j
+TRUE
+FuzzyCLIPS> FuzzyCLIPS> 
+=== Resultados FuzzyCLIPS ===
+Centro de gravedad (moment-defuzzify): 206.2010656370844 C
+Media de los maximos (maximum-defuzzify): 230.0 C
+================================
+Conjunto difuso agregado (temperatura):
+<Fact-4>
+FuzzyCLIPS> 
+
