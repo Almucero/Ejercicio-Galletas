@@ -1,6 +1,0 @@
-Difusificacion x=6
-  un_poco_crudas: 0.500000
-  medio_hechas: 1.000000
-  doraditas: 0.500000
-MOM: 230.000000
-COG: 206.250000

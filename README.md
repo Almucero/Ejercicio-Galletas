@@ -1,40 +1,26 @@
-# Galletas-De-La-Abuela-Maria
+# Ejercicio-Galletas
 
-Control difuso de un horno con FuzzyCLIPS (Máster FP en IA y Big Data).
+Control difuso del horno de las galletas de la abuela María (FuzzyCLIPS).
 
 ## Contenido
 
-| Archivo / carpeta | Descripción |
-|---|---|
-| `RESOLUCION_MANUAL.md` | Difusificación, inferencia, agregación y desdifusificación (MOM y COG) |
-| `graficas/` | Funciones de pertenencia y agregación |
-| `fuzzyclips/galletas.clp` | Base de conocimiento y hechos en FuzzyCLIPS |
-| `calcular_y_graficar.py` | Cálculo numérico y generación de gráficas |
-| `capturas/` | Salida de la ejecución en FuzzyCLIPS |
-| `resultados_calculo.txt` | Resumen numérico |
+- `Resolucion.md`: resolución manual, gráficas, código y captura
+- `galletas.clp`: base de conocimiento y hechos
+- `grafica_indice.png`, `grafica_temperatura.png`, `grafica_agregacion.png`
+- `captura_fuzzyclips.png`
 
 ## Resultados (índice cromático = 6)
 
 | Método | Temperatura |
 |---|---|
-| Media de los máximos (MOM) | **230 °C** |
-| Centro de gravedad (COG) | **≈ 206.25 °C** (FuzzyCLIPS ≈ 206.20 °C) |
+| Media de los máximos | 230 °C |
+| Centro de gravedad | 206.25 °C (FuzzyCLIPS: 206.20 °C) |
 
-## Cómo ejecutar FuzzyCLIPS
-
-Con `fzclipscmd.exe` (incluido en FuzzyCLIPS 6.10d):
+## Cómo ejecutar
 
 ```text
 (clear)
-(load "fuzzyclips/galletas.clp")
+(load "galletas.clp")
 (reset)
 (run)
 ```
-
-## Cómo regenerar las gráficas
-
-```bash
-python calcular_y_graficar.py
-```
-
-Requisitos: `matplotlib`, `numpy`.
